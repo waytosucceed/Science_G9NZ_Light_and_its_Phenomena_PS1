@@ -1,0 +1,74 @@
+{
+  "heading": "G9NZ_Light and its Phenomena",
+  "topics": [
+    {
+      "heading": "Light and its Phenomena",
+      "questions": [
+        {
+          "questionNo": 1,
+          "section": "short",
+          "marks": 3,
+          "question": ["Light takes 1.3 seconds to travel from the Earth to the Moon. Given that the speed of light is 300,000,000 m/s, calculate the distance between the Earth and the Moon.  (3 marks)Given:<br>Time = ______sec<br>Speed of light  = ______m/s<br><br>Formula: <br>Speed = ",{ "fraction": { "numerator": "______", "denominator": "______" } },"<br>So, distance = ______x______<br><br>Calculation:<br>Distance = ______x ______<br><br>Final answer:<br>Distance between the Earth and the Moon =  ______m<br>=  ______km"],
+          "input": ["","","","","","","","","",""],
+          "answer": ["1.3","300000000","distance","time","speed","time","300000000","1.3","390000000","390000"]
+        },
+        {
+          "questionNo": 2,
+          "section": "short",
+          "marks": 3,
+          "question": ["What is optical science (optics)? Describe some phenomena that can be explained using optical science. Also, name two instruments each that use optical science to help us see very small objects and very distant objects.<br><br>Optical science (optics):<br>Phenomena explained by optics: <br>Instruments based on optical science:<br>(a)To see very small objects:<br>(b)To see very distant objects:"],
+          "text_area": "",
+          "answer": ["Optical science (optics): Optics is the branch of physics that deals with the study of light and explains how light interacts with the world around us.<br><b>Phenomena explained by optics:</b> <br>How shadows are formed<br>How light reflects from a mirror<br>How it bends (refracts) when passing through glass or water<br>Why light splits into different colours when it passes through a prism<br>And how a rainbow forms<br><br><b>Instruments based on optical science:</b><br>(a) To see very small objects: Microscope, Compound microscope<br>(b) To see very distant objects: Telescope, Binoculars"]
+        },
+        {
+          "questionNo": 3,
+          "section": "short",
+          "marks": 3,
+          "question": ["A student observes that their shadow is long in the morning, short at noon, and long again in the evening.<br>Explain why this happens using the position of the Sun and the behavior of light."],
+          "text_area": "",
+          "answer": ["This happens because the position of the Sun changes in the sky during the day, which affects how light falls on the object.<br><br><b></b>Morning and evening: The Sun is low on the horizon. Light rays strike the object at a slanting angle, so the shadow stretches out and becomes long.<br><br><b></b>Noon:</b> The Sun is almost directly overhead. Light rays fall more vertically, so the shadow forms directly under the object and becomes short.<br>The angle of light determines shadow length:<br>Low angle → Long shadow <br>High angle → Short shadow."]
+        },
+        {
+          "questionNo": 4,
+          "section": "short",
+          "marks": 3,
+           "question": ["How do luminous objects produce light? Describe your answer with at least two examples."],
+          "text_area": "",
+          "answer": ["Luminous objects produce light by converting other forms of energy into light energy. This can happen in different ways, such as through heat, electricity, or chemical reactions.<br><b>For example:</b> the Sun produces light through nuclear reactions in its core, releasing a huge amount of energy as light and heat. A candle flame produces light through a chemical reaction (burning of wax), where heat energy is converted into light. An electric bulb gives light when electric current passes through it, converting electrical energy into light energy."]
+        },
+        {
+          "questionNo": 5,
+          "section": "short",
+          "marks": 3,
+          "question": ["What is meant by the reflection of light? Explain the difference between regular reflection and diffuse reflection with suitable examples.   (3 marks)"],
+           "text_area": "",
+          "answer": ["Reflection of light: Reflection is the bouncing back of light rays when they strike a surface. This is why we are able to see objects- light reflects off them and enters our eyes.<br>Reflection is mainly of two types:<br>1. Regular reflection: When light falls on a smooth surface like a mirror, glass window, or still water, the reflected rays travel in a uniform direction and form a clear image. This is called “Regular reflection”.  <br>Examples:  Plane mirror, Calm water surface, Polished metal<br>2. Diffuse reflection: When light falls on a rough surface like a wall or an egg, the reflected rays scatter in many different directions, so no clear image is formed. This is called “Diffuse reflection”. <br>Examples: Wall, Paper, Road surface"]
+        },
+        {
+          "questionNo": 6,
+          "section": "short",
+          "marks": 3,
+          "question": [" Explain what a periscope is and describe how it is used in real-life situations.  (3 marks)"],
+          "text_area": "",
+          "answer": ["A periscope is an optical device that uses two plane mirrors (or prisms) placed at 45° angles to reflect light. It allows a person to see objects that are not in their direct line of sight by changing the direction of light.<br>In real-life situations, periscopes are used in several ways. In submarines, they help people see above the surface of the water while remaining underwater. In the military, soldiers use periscopes to look over walls or around obstacles without exposing themselves to danger. Periscopes can also be used for observation in places where it is difficult or unsafe to look directly."]
+        },
+        {
+          "questionNo": 7,
+          "section": "short",
+          "marks": 3,
+          "question": ["What are waves? Classify waves into mechanical waves and electromagnetic waves, and give suitable examples of each type. (3 marks)"],
+          "text_area": "",
+          "answer": ["Wave: A wave is a disturbance that transfers energy from one place to another without transferring matter.In a wave, the particles of the medium do not move forward with the wave. Instead, they move up and down or back and forth around their fixed positions. As the wave travels, it transfers energy from one place to another, but the particles of the medium remain in their original positions. Based on whether a medium is required or not, waves can be classified into two types: <br><b>Mechanical waves:</b> Mechanical waves are waves that require a medium (matter) such as solids, liquids, or gases to travel.<br><b>Examples:</b><br>Sound waves in air. These are longitudinal mechanical waves because particles vibrate parallel to the direction of wave motion.<br>Water waves in the ocean. These are generally considered transverse mechanical waves at the surface, as particles move up and down. <br><b>Electromagnetic waves:</b> Waves that do not require any medium to travel and can move even through a vacuum are called “electromagnetic waves”.<br><b>Examples:</b>  <br>Light travels from the Sun to the Earth and makes our planet bright. <br>Radio waves are used for communication, such as radio, TV, mobile signals, and the internet. "]
+        },
+        {
+          "questionNo": 8,
+          "section": "short",
+          "marks": 3,
+          "question": ["(a) What are luminous and non-luminous objects? Explain with examples.<br>Below is a list of objects. Classify them into luminous and non-luminous objects.<br><br><b><i>Objects:</i></b> Sun, Moon, Candle flame, Electric bulb , Mirror, Stars, Book, Torch,  Chair, Firefly, Mirror ball, Lamp"],
+          "text_area": "",
+          "answer": ["(a) <b>Luminous objects:</b> Luminous objects are objects that produce their own light. They are sources of light. Because they give out light, they can be seen even in complete darkness.<br>For example: Sun, stars, candle flame, electric bulb.<br><br><b>Non-luminous objects:</b> Non-luminous objects are objects that do not produce their own light. They can only be seen when light from a luminous source falls on them and reflects into our eyes.<br>For example: Moon, chair, book, mirror.<br><br>(b)<b>Classification of objects:</b><br><b>Luminous objects:</b> Sun, Candle flame, Electric bulb, Stars, Torch,  Firefly,  Lamp <br><b>Non-luminous objects:</b>  Moon, Mirror,  Book,  Chair,  Mirror ball"]
+        }
+      ]
+    }
+  ]
+}
